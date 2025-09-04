@@ -1,0 +1,28 @@
+{
+  "name": "DatePicker",
+  "label": "Date Picker",
+  "type": "widget",
+  "version": "1.17.0",
+  "exbVersion": "1.17.0",
+  "framework": "react",
+  "author": "Padraic Cohen",
+  "description": "Pick a date‑time value and set the map view's TimeExtent.",
+  "setting": "setting",
+  "properties": {},
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 320,
+    "height": 110
+  },
+  "supportMapWidget": true,
+  "useMapWidget": true,
+  "widgetType": "controller",
+  "dependencies": [
+    "jimu-core",
+    "jimu-ui",
+    "jimu-for-builder",
+    "jimu-arcgis"
+  ]
+}

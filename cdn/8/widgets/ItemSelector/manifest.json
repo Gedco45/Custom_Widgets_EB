@@ -1,0 +1,27 @@
+{
+  "name": "ItemSelector",
+  "label": "Item Selector",
+  "type": "widget",
+  "version": "1.17.0",
+  "exbVersion": "1.17.0",
+  "author": "Esri",
+  "description": "Custom widget for selecting and loading maps.",
+  "framework": "react",
+  "properties": {
+    "settings": "settings"
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 800,
+    "height": 500
+  },
+  "supportMapWidget": true,
+  "useMapWidget": true,
+  "dependencies": [
+    "jimu-core",
+    "jimu-ui",
+    "jimu-arcgis"
+  ]
+}

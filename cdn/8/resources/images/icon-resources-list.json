@@ -1,0 +1,41 @@
+{
+  "1756316261819.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1756316261819.png",
+    "properties": {
+      "filename": "1756316261819.png",
+      "originalName": "exportpng(1).png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1756316261819.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  },
+  "1756331685472.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1756331685472.png",
+    "properties": {
+      "filename": "1756331685472.png",
+      "originalName": "exportpng(1).png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1756331685472.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  },
+  "1756844446015.webp": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1756844446015.webp",
+    "properties": {
+      "filename": "1756844446015.webp",
+      "originalName": "clock-icon-transparent-free-icon-free-png.webp",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1756844446015.webp",
+      "inlineSvg": false
+    }
+  },
+  "1757016189801.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1757016189801.png",
+    "properties": {
+      "filename": "1757016189801.png",
+      "originalName": "exportpng.png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1757016189801.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  }
+}

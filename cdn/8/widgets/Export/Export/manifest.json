@@ -1,0 +1,31 @@
+{
+  "name": "Export",
+  "label": "Export",
+  "type": "widget",
+  "version": "1.18.0",
+  "icon": "icon.svg",
+  "exbVersion": "1.18.0",
+  "author": "Jenifer Amado",
+  "description": "This is a widget which export the visible extent",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasConfig": true,
+    "hasSettingPage": true,
+    "hasSettingUIFile": true,
+    "hasSettingLocale": true,
+    "hasSettingStyle": true
+  },
+  "useMapWidget": true,
+  "supportMapWidget": true,
+  "translatedLocales": [
+    "en"
+  ],
+  "requiredLibs": [
+    "esri/geometry/geometryEngine"
+  ],
+  "defaultSize": {
+    "width": 200,
+    "height": 200
+  }
+}

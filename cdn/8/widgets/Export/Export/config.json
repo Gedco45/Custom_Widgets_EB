@@ -1,0 +1,6 @@
+{
+  "type": "immutable",
+  "properties": {
+    "useMapWidget": true
+  }
+}

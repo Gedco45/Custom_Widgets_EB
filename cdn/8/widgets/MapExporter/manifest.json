@@ -1,0 +1,27 @@
+{
+  "name": "MapExporter",
+  "label": "Map Exporter",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.17.0",
+  "author": "Padraic Cohen",
+  "description": "Export features from a map widget to KML",
+  "framework": "react",
+  "properties": {
+    "hasSettingPage": true
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 300,
+    "height": 100
+  },
+  "supportMapWidget": true,
+  "useMapWidget": true,
+  "dependencies": [
+    "jimu-core",
+    "jimu-ui",
+    "jimu-arcgis"
+  ]
+}
